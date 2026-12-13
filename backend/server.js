@@ -144,5 +144,5 @@ app.post('/api/appeal', requireAuth, async (req, res) => {
 });
 
 app.listen(PORT, "0.0.0.0", () => {
-  console.log(`Сервер запущен на http://localhost:${port}`);
+  console.log(`Сервер запущен на http://localhost:${PORT}`);
 });
