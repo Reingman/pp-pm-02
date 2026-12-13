@@ -6,7 +6,7 @@ require('dotenv').config();
 const db = require('./db');
 
 const app = express();
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 80;
 
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
@@ -143,4 +143,6 @@ app.post('/api/appeal', requireAuth, async (req, res) => {
     }
 });
 
-app.listen(PORT, () => console.log(`🚀 Сервер запущен: http://localhost:${PORT}`));
+app.listen(port, "0.0.0.0", () => {
+  console.log(`Сервер запущен на http://localhost:${port}`);
+});
