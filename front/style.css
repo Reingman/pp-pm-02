@@ -878,3 +878,84 @@ a.zab {
     margin-top: 5px;
     font-weight: normal;
 }
+
+/*адаптация под телефон*/
+@media (max-width: 768px) {
+    .header-top {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    .logo {
+        width: 180px;
+        height: 60px;
+        margin-right: 10px;
+    }
+    .header-call-link {
+        font-size: 20px;
+    }
+    .header-call img {
+        width: 45px;
+    }
+    .header-icon-208 img {
+        width: 50px;
+        margin-top: 15px;
+    }
+
+    .header-menu > ul {
+        flex-wrap: wrap;
+        gap: 10px 15px;
+        width: 100%;
+    }
+    .header-menu > ul > li > a {
+        font-size: 14px;
+    }
+
+    .qwer {
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 15px;
+    }
+
+    .iconki {
+        flex-wrap: wrap;
+    }
+    .iconki a {
+        flex: 1 1 45%;
+    }
+
+    .levprav {
+        flex-direction: column;
+    }
+    .levo::after {
+        display: none;
+    }
+
+    .news ul {
+        grid-template-columns: 1fr;
+    }
+
+    .razmetka-info {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+    .footer-bottom-flex {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .logreg {
+        grid-template-columns: 1fr;
+    }
+    .row-3, .row-2 {
+        grid-template-columns: 1fr;
+    }
+    .form-actions {
+        flex-direction: column;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        font-size: 16px;
+    }
+}

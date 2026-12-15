@@ -249,7 +249,11 @@ async function submitAppeal(e) {
     try {
         const res = await fetch('/api/appeal', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(formData) });
         const data = await res.json();
-        if (data.success) { alert('Обращение успешно отправлено!'); e.target.reset(); } 
+        if (data.success) { 
+            alert('Обращение успешно отправлено!'); 
+            window.location.href = '/'; 
+        } 
+
         else { 
             alert('Ошибка: ' + data.message); 
             if (data.message.includes('авторизация') || data.message.includes('Сессия')) window.location.href = '/login.html'; 
